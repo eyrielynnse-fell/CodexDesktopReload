@@ -54,7 +54,7 @@
     "@electron/fuses": "^1.8.0",
     "@electron/rebuild": "^4.0.3",
     "acorn": "^8.15.0",
-    "electron": "~40.0.0"
+    "electron": "~40.8.5"
   },
   "dependencies": {
     "@sentry/electron": "^5.0.0",
